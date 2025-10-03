@@ -1,0 +1,12 @@
+{
+    "agents": [
+        "codex",
+        "copilot",
+        "cursor"
+    ],
+    "editors": [
+        "cursor",
+        "vscode"
+    ],
+    "guidelines": []
+}
